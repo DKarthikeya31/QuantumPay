@@ -16,7 +16,7 @@
 **QuantumPay** is a **Stripe-inspired payment backend system** focused on **correctness, reliability, and failure safety**.  
 Instead of UI-heavy demos, QuantumPay models how **real fintech systems** are built and reasoned about.
 
-The system demonstrates:
+The system demonstrates:-
 - Deterministic payment state transitions  
 - Immutable, append-only event sourcing  
 - Idempotent APIs for safe retries  
