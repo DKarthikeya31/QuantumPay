@@ -30,10 +30,10 @@ The system demonstrates:-
 ## 🎯 Why QuantumPay Exists
 
 Payment systems operate in unreliable environments:
-- Network failures  
-- Client retries  
-- Partial database commits  
-- Webhook endpoint downtime  
+- Network failures.  
+- Client retries.  
+- Partial database commits.  
+- Webhook endpoint downtime.  
 
 **QuantumPay guarantees correctness even under repeated failures.**
 
