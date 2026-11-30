@@ -39,7 +39,7 @@ Payment systems operate in unreliable environments:
 
 ---
 
-## ✨ Core Guarantees
+## Core Guarantees
 
 | Guarantee | Implementation |
 |---------|----------------|
