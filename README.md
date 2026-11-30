@@ -1,4 +1,4 @@
-# 💳 QuantumPay — Event-Driven Payment & Webhook Reliability Platform  
+# 💳 QuantumPay: Event-Driven Payment & Webhook Reliability Platform  
 ### *Fintech-Grade • Idempotent APIs • Immutable Event Store • Production-Ready*
 
 ![Node.js](https://img.shields.io/badge/Runtime-Node.js-green?logo=node.js)
