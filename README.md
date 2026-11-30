@@ -41,7 +41,7 @@ Payment systems operate in unreliable environments:
 
 ## Core Guarantees
 
-| Guarantee | Implementation |
+|Guarantee |  Implementation |
 |---------|----------------|
 | Correct payment lifecycle | Strict Finite State Machine |
 | Full audit trail | Immutable event store |
